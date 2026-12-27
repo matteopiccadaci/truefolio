@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>TrueFolio</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Sun, 27 Dec 2026 12:47:44 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio-0.1.0.zip" length="5149955" type="application/octet-stream" sparkle:edSignature="oYGoCYjzU4VtLRPbg7JkW0//1sE40Fa2n5lFbCtcywYWicRaO1sXL92bk7WfLa9HK1k6rpfIWcS9K1p6QkhaBg=="/>
+        </item>
+    </channel>
+</rss>
