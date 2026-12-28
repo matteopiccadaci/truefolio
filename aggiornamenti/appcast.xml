@@ -3,6 +3,18 @@
     <channel>
         <title>TrueFolio</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Mon, 28 Dec 2026 08:00:03 +0100</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio-0.1.1.html</sparkle:releaseNotesLink>
+            <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio-0.1.1.zip" length="8930679" type="application/octet-stream" sparkle:edSignature="gX1XpEYjhFdGzLRh70wP9OgIueWw+XD89zKo8jWH3SJ+PoNzsvudPlVqQB4FQFK5y49ElNtKiVgclTnE9hPQAw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio2-1.delta" sparkle:deltaFrom="1" length="4917922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9LaGH5REI0KD+lbOeagtQobGszyobfAQkQUYbKC2mamb0WhTpjf6vx/vAF4OBelApFrTwVf0WaR+mHf6eMAIBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Sun, 27 Dec 2026 12:47:44 +0100</pubDate>
             <sparkle:version>1</sparkle:version>
