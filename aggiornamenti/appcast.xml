@@ -3,6 +3,21 @@
     <channel>
         <title>TrueFolio</title>
         <item>
+            <title>0.2.2</title>
+            <pubDate>Mon, 28 Dec 2026 20:55:50 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio-0.2.2.html</sparkle:releaseNotesLink>
+            <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio-0.2.2.zip" length="10841661" type="application/octet-stream" sparkle:edSignature="C9yswfa+80pk+X1YyVWBnPxxDm7LjU8Mb6H244nT3I7tBDVJooQKonwc9ovZWKSMAc83qsYSb6hCjYMbOxB2Bg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio5-4.delta" sparkle:deltaFrom="4" length="1513770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="94EnXy8kX2XCH6oUKcXXK8EHFBSfg3TBjV2M31/NHqKKGijbmceN53p2TLQcHDkeYQRG6/bcnBWZNL0eeCJYBA=="/>
+                <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio5-3.delta" sparkle:deltaFrom="3" length="2082290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xMVjFH5dhBeYVafjyJzRSxgMp+FqcNaxwf66aBcpJfNjmUl5H7eKZ72PqcLFrLJbg5uzL+0aJSnso1ngCnaEAw=="/>
+                <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio5-2.delta" sparkle:deltaFrom="2" length="3525650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Lo3PopUykJp5dDapWqWZDtfZVCqmses37swmW9JmtqTQcIfIR9Dtt+L+vxELTETO/ZSBkOnOg8m/dzFuTFoOCg=="/>
+                <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio5-1.delta" sparkle:deltaFrom="1" length="6507802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="79h8hTCJdOP0iO8drAsFgg3yusKfPU1E5jmdP6wSrh0ecLWcnB+GH/AU7LoH3zrI+ZGV8x6JQPTfp+iPj1t2CQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Mon, 28 Dec 2026 19:59:08 +0100</pubDate>
             <sparkle:version>4</sparkle:version>
@@ -27,18 +42,6 @@
             <sparkle:deltas>
                 <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio3-2.delta" sparkle:deltaFrom="2" length="2832314" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1Cc5XNSpxJQROHpvTVYI/+OGkZyvy+/CgtA+NqeaYj7B7cVs9iB3wLUyMdKvncrMe2DLHzbQ3yDftNXJfZZdDA=="/>
                 <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio3-1.delta" sparkle:deltaFrom="1" length="6010406" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O01a3l3RmY43md17rLjePZ6jxvzlQYhX4jq+iN8LyvSQ4aUbh7cDiD/ryt1h9I2dhW0VDwo/2g9IVe30IBkUBw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.1</title>
-            <pubDate>Mon, 28 Dec 2026 08:00:03 +0100</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio-0.1.1.html</sparkle:releaseNotesLink>
-            <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio-0.1.1.zip" length="8930679" type="application/octet-stream" sparkle:edSignature="gX1XpEYjhFdGzLRh70wP9OgIueWw+XD89zKo8jWH3SJ+PoNzsvudPlVqQB4FQFK5y49ElNtKiVgclTnE9hPQAw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://matteopiccadaci.github.io/truefolio/aggiornamenti/TrueFolio2-1.delta" sparkle:deltaFrom="1" length="4917922" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9LaGH5REI0KD+lbOeagtQobGszyobfAQkQUYbKC2mamb0WhTpjf6vx/vAF4OBelApFrTwVf0WaR+mHf6eMAIBA=="/>
             </sparkle:deltas>
         </item>
     </channel>
